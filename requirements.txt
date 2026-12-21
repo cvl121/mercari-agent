@@ -1,0 +1,7 @@
+# Official Anthropic SDK: Claude API client used for the tool-calling agent loop.
+anthropic==2.17.0
+
+# Browser automation: Mercari Japan renders search results with JavaScript,
+# so pages are loaded in headless Chromium.
+# After installing, download the browser once with: playwright install chromium
+playwright==1.66.0
